@@ -1,0 +1,43 @@
+
+
+.overlay {
+    top: 58%;
+    left: 54%;
+    transform: translate(-58%, -54%);
+    z-index: 1;
+}
+
+.ring {
+    position: absolute;
+    top: 58%;
+    left: 55%;
+    transform: translate(-58%, -55%);
+    z-index: 2;
+}
+
+.img {
+    z-index: 3;
+    transform: translate(-50%, -50%); 
+    top: 50%;
+    left: 50%;
+    animation: shoe 2.5s linear infinite;
+    position: absolute;
+}
+
+@keyframes shoe {
+    0%{
+        top: 58%;
+    }
+    70%{
+        top: 54%;
+    }
+    100%{
+        top: 58%;
+    }
+    
+}
+
+
+.img .banner-img{
+    max-width: 350px !important;
+}
